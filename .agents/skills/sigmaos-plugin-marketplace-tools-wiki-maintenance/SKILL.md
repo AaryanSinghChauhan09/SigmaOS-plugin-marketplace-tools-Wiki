@@ -1,6 +1,6 @@
 ---
 name: sigmaos-plugin-marketplace-tools-wiki-maintenance
-description: Maintain SigmaOS-plugin-marketplace-tools-Wiki (sigmaos): Wiki documentation repository for SigmaOS-plugin-marketplace-tools
+description: "Maintain SigmaOS-plugin-marketplace-tools-Wiki (sigmaos): Wiki documentation repository for SigmaOS-plugin-marketplace-tools"
 ---
 
 # SigmaOS-plugin-marketplace-tools-Wiki Maintenance & Parity Skill
