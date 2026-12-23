@@ -43,4 +43,4 @@ rather than hand-editing._
 
 ## Depends on
 
-- [SigmaOS-plugin-marketplace-tools](https://github.com/AaryanSinghChauhan09/SigmaOS-plugin-marketplace-tools) — declared dependency
+- [SigmaOS-plugin-marketplace-tools](https://github.com/AaryanSinghChauhan09/SigmaOS-plugin-marketplace-tools) — SigmaOS Plugins marketplace — community plugin discovery, inspection, and install site
